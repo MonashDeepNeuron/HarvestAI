@@ -33,3 +33,9 @@ desktop.ini
 build/
 install/
 log/
+
+# STM32CubeIDE build 
+Debug/
+Release/
+.metadata/
+*.launch
